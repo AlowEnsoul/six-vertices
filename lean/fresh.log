@@ -1,0 +1,16 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Checking Bounds.lean
+Checking Merge.lean
+Checking Grow.lean
+Checking Forest.lean
+Checking Centre.lean
+Checking Metric.lean
+Checking Sharp.lean
+Checking Result.lean
+'Gaps.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gaps.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gaps.examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gaps.Tree.allTrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gaps.pathLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Result with --fresh
+Fresh kernel replay completed.

@@ -1,0 +1,8 @@
+*.olean
+*.ilean
+*.aux
+*.out
+*.synctex.gz
+Rank-Rigidity.log
+.lake/
+.DS_Store
